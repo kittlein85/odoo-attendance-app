@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores de Odoo -->
+    <color name="odoo_purple">#875A7B</color>
+    <color name="odoo_purple_dark">#62416B</color>
+    <color name="odoo_text">#4C4C4C</color>
+    <color name="odoo_gray_light">#F1F1F1</color>
+    <color name="odoo_gray">#8F8F8F</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    
+    <!-- Estados -->
+    <color name="success_green">#28a745</color>
+    <color name="error_red">#dc3545</color>
+</resources>
