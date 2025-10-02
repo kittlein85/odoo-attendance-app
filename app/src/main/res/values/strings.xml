@@ -1,5 +1,23 @@
-<resources>
+<![CDATA[<resources>
     <string name="app_name">Odoo Attendance</string>
+    <string name="sign_in">Sign in</string>
+    <string name="database">Database</string>
+    <string name="server_url">Server URL (e.g. https://demo.odoo.com)</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="log_in">Log in</string>
+    <string name="error_login">Invalid login credentials</string>
+    <string name="error_connection">Connection error. Please try again.</string>
+    <!-- Attendance strings -->
+    <string name="check_in">Check In</string>
+    <string name="check_out">Check Out</string>
+    <string name="welcome">Welcome</string>
+    <string name="goodbye">Goodbye</string>
+    <string name="last_check_in">Last check in: %1$s</string>
+    <string name="last_check_out">Last check out: %1$s</string>
+    <string name="worked_hours">Worked hours: %1$s</string>
+</resources>]]>ring name="app_name">Odoo Attendance</string>
     <string name="sign_in">Sign in</string>
     <string name="database">Database</string>
     <string name="server_url">Server URL (e.g. https://demo.odoo.com)</string>
