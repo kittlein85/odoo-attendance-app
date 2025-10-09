@@ -29,10 +29,11 @@
         </com.google.android.material.appbar.AppBarLayout>
 
         <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/constraintLayout"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            app:layout_behavior="@string/appbar_scrolling_view_behavior"
-            android:padding="16dp">
+            android:padding="16dp"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior">
 
             <!-- Tarjeta de Empleado -->
             <com.google.android.material.card.MaterialCardView
@@ -54,10 +55,10 @@
                         android:id="@+id/tvEmployeeName"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@{viewModel.employeeName}"
+                        android:text="@{viewModel.employee.name}"
                         android:textSize="24sp"
                         android:textStyle="bold"
-                        tools:text="John Doe"/>
+                        tools:text="John Doe" />
 
                     <TextView
                         android:id="@+id/tvLastCheckIn"
@@ -65,7 +66,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="8dp"
                         android:text="@{@string/last_check_in(viewModel.lastCheckIn)}"
-                        tools:text="Last check in: 09:00 AM"/>
+                        tools:text="Last check in: 09:00 AM" />
 
                     <TextView
                         android:id="@+id/tvLastCheckOut"
@@ -73,7 +74,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:text="@{@string/last_check_out(viewModel.lastCheckOut)}"
-                        tools:text="Last check out: 05:00 PM"/>
+                        tools:text="Last check out: 05:00 PM" />
 
                     <TextView
                         android:id="@+id/tvWorkedHours"
@@ -81,42 +82,42 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:text="@{@string/worked_hours(viewModel.workedHours)}"
-                        tools:text="Worked hours: 8:00"/>
+                        tools:text="Worked hours: 8:00" />
 
                 </LinearLayout>
 
             </com.google.android.material.card.MaterialCardView>
 
             <!-- Botón Check In/Out -->
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnCheckInOut"
-                android:layout_width="200dp"
-                android:layout_height="200dp"
-                android:text="@{viewModel.isCheckedIn ? @string/check_out : @string/check_in}"
-                android:textSize="24sp"
-                app:cornerRadius="100dp"
-                android:onClick="@{() -> viewModel.onCheckInOutClick()}"
-                style="@style/OdooButton"
-                app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/cardEmployee"
-                tools:text="Check In"/>
 
             <!-- Progress Bar -->
+
             <ProgressBar
                 android:id="@+id/progressBar"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:visibility="gone"
                 android:indeterminateTint="@color/odoo_purple"
+                android:visibility="gone"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toTopOf="parent"
-                tools:visibility="visible"/>
+                tools:visibility="visible" />
 
         </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCheckInOut"
+            style="@style/OdooButton"
+            android:layout_width="210dp"
+            android:layout_height="71dp"
+            android:onClick="@{() -> viewModel.onCheckInOutClick()}"
+            android:text="@{viewModel.isCheckedIn ? @string/check_out : @string/check_in}"
+            android:textSize="24sp"
+            app:cornerRadius="100dp"
+            app:layout_anchor="@+id/constraintLayout"
+            app:layout_anchorGravity="center"
+            tools:text="Check In" />
 
     </androidx.coordinatorlayout.widget.CoordinatorLayout>
 </layout>

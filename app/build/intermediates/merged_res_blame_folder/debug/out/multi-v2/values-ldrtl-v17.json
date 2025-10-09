@@ -4,7 +4,7 @@
             "outputFile": "com.example.odooattendance.app-mergeDebugResources-39:/values-ldrtl-v17/values-ldrtl-v17.xml",
             "map": [
                 {
-                    "source": "/home/codespace/.gradle/caches/8.14.2/transforms/6bb86dcf595032cfe72b65f48ca6403d/transformed/material-1.8.0/res/values-ldrtl-v17/values-ldrtl-v17.xml",
+                    "source": "C:\\Users\\marcos.kittlein\\.gradle\\caches\\8.14.2\\transforms\\6bb86dcf595032cfe72b65f48ca6403d\\transformed\\material-1.8.0\\res\\values-ldrtl-v17\\values-ldrtl-v17.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",

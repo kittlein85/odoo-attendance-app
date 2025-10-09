@@ -9,6 +9,7 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.appcompat.widget.Toolbar;
+import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.databinding.Bindable;
 import androidx.databinding.DataBindingUtil;
 import androidx.databinding.ViewDataBinding;
@@ -25,6 +26,9 @@ public abstract class ActivityAttendanceBinding extends ViewDataBinding {
 
   @NonNull
   public final MaterialCardView cardEmployee;
+
+  @NonNull
+  public final ConstraintLayout constraintLayout;
 
   @NonNull
   public final ProgressBar progressBar;
@@ -48,12 +52,14 @@ public abstract class ActivityAttendanceBinding extends ViewDataBinding {
   protected AttendanceViewModel mViewModel;
 
   protected ActivityAttendanceBinding(Object _bindingComponent, View _root, int _localFieldCount,
-      MaterialButton btnCheckInOut, MaterialCardView cardEmployee, ProgressBar progressBar,
-      Toolbar toolbar, TextView tvEmployeeName, TextView tvLastCheckIn, TextView tvLastCheckOut,
+      MaterialButton btnCheckInOut, MaterialCardView cardEmployee,
+      ConstraintLayout constraintLayout, ProgressBar progressBar, Toolbar toolbar,
+      TextView tvEmployeeName, TextView tvLastCheckIn, TextView tvLastCheckOut,
       TextView tvWorkedHours) {
     super(_bindingComponent, _root, _localFieldCount);
     this.btnCheckInOut = btnCheckInOut;
     this.cardEmployee = cardEmployee;
+    this.constraintLayout = constraintLayout;
     this.progressBar = progressBar;
     this.toolbar = toolbar;
     this.tvEmployeeName = tvEmployeeName;

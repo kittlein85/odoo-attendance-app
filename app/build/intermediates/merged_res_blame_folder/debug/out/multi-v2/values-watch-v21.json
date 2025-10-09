@@ -4,7 +4,7 @@
             "outputFile": "com.example.odooattendance.app-mergeDebugResources-39:/values-watch-v21/values-watch-v21.xml",
             "map": [
                 {
-                    "source": "/home/codespace/.gradle/caches/8.14.2/transforms/019a277d3d736658bf2aad9fb111fd3d/transformed/appcompat-1.6.1/res/values-watch-v21/values-watch-v21.xml",
+                    "source": "C:\\Users\\marcos.kittlein\\.gradle\\caches\\8.14.2\\transforms\\019a277d3d736658bf2aad9fb111fd3d\\transformed\\appcompat-1.6.1\\res\\values-watch-v21\\values-watch-v21.xml",
                     "from": {
                         "startLines": "2,6,10",
                         "startColumns": "4,4,4",

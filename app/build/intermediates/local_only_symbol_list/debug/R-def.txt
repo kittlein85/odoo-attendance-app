@@ -31,6 +31,7 @@ string app_name
 string check_in
 string check_out
 string database
+string email
 string error_connection
 string error_login
 string goodbye

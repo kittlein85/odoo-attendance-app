@@ -13,6 +13,7 @@
     <string name="check_in">Check In</string>
     <string name="check_out">Check Out</string>
     <string name="database">Database</string>
+    <string name="email">Email</string>
     <string name="error_connection">Connection error. Please try again.</string>
     <string name="error_login">Invalid login credentials</string>
     <string name="goodbye">Goodbye</string>
@@ -26,25 +27,27 @@
     <string name="welcome">Welcome</string>
     <string name="worked_hours">Worked hours: %1$s</string>
     <style name="OdooButton" parent="Widget.MaterialComponents.Button">
-        <item name="android:textColor">@color/white</item>
-        <item name="android:textAllCaps">false</item>
-        <item name="backgroundTint">@color/odoo_purple</item>
-        <item name="cornerRadius">4dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundTint">?attr/colorPrimary</item>
+        <item name="android:textColor">?attr/colorOnPrimary</item>
     </style>
     <style name="OdooEditText" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
-        <item name="boxStrokeColor">@color/odoo_purple</item>
-        <item name="hintTextColor">@color/odoo_purple</item>
+        
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
     </style>
-    <style name="TextTitle">
+    <style name="TextTitle" parent="Widget.MaterialComponents.TextView">
+        
         <item name="android:textSize">24sp</item>
-        <item name="android:textColor">@color/odoo_text</item>
         <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
     </style>
-    <style name="Theme.OdooAttendance" parent="Theme.MaterialComponents.Light.NoActionBar">
-        <item name="colorPrimary">@color/odoo_purple</item>
-        <item name="colorPrimaryDark">@color/odoo_purple_dark</item>
-        <item name="colorAccent">@color/odoo_purple</item>
-        <item name="android:textColor">@color/odoo_text</item>
-        <item name="android:windowBackground">@color/odoo_gray_light</item>
+    <style name="Theme.OdooAttendance" parent="Theme.MaterialComponents.DayNight.Bridge">
+        
     </style>
 </resources>

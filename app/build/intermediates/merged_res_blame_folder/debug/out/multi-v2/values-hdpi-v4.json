@@ -4,7 +4,7 @@
             "outputFile": "com.example.odooattendance.app-mergeDebugResources-39:/values-hdpi-v4/values-hdpi-v4.xml",
             "map": [
                 {
-                    "source": "/home/codespace/.gradle/caches/8.14.2/transforms/019a277d3d736658bf2aad9fb111fd3d/transformed/appcompat-1.6.1/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "source": "C:\\Users\\marcos.kittlein\\.gradle\\caches\\8.14.2\\transforms\\019a277d3d736658bf2aad9fb111fd3d\\transformed\\appcompat-1.6.1\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

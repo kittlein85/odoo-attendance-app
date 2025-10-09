@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.odooattendance.app-debug-45:/drawable_edit_text_background.xml.flat",
+        "source": "com.example.odooattendance.app-main-47:/drawable/edit_text_background.xml"
+    },
+    {
+        "merged": "com.example.odooattendance.app-debug-45:/layout_activity_login.xml.flat",
+        "source": "com.example.odooattendance.app-main-47:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.odooattendance.app-debug-45:/xml_network_security_config.xml.flat",
+        "source": "com.example.odooattendance.app-main-47:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.example.odooattendance.app-debug-45:/layout_activity_main.xml.flat",
+        "source": "com.example.odooattendance.app-main-47:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.odooattendance.app-debug-45:/layout_activity_attendance.xml.flat",
+        "source": "com.example.odooattendance.app-main-47:/layout/activity_attendance.xml"
+    },
+    {
+        "merged": "com.example.odooattendance.app-debug-45:/drawable_odoo_logo.xml.flat",
+        "source": "com.example.odooattendance.app-main-47:/drawable/odoo_logo.xml"
+    }
+]
